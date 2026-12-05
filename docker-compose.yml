@@ -1,0 +1,35 @@
+# Ejecución local: API + PostgreSQL. Uso: docker compose up --build
+# Las credenciales de aquí son solo para el equipo local.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: universidades
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      retries: 20
+
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      DB_HOST: db
+      DB_PORT: "5432"
+      DB_NAME: universidades
+      DB_USERNAME: postgres
+      DB_PASSWORD: postgres
+      DB_SSL_MODE: Disable
+      DB_SCHEMA: universidades_aspnet
+      JWT_SECRET: ${JWT_SECRET:-solo-local-cambiar-esta-clave-0123456789}
+      ADMIN_NAME: Administrador Local
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin.local@example.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-LocalAdmin123}

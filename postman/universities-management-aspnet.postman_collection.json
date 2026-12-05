@@ -17,7 +17,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "https://universities-management-aspnet.onrender.com"
+      "value": "https://universities-management-aspnet-hexagonal.onrender.com"
     },
     {
       "key": "adminEmail",

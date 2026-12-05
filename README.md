@@ -9,9 +9,9 @@ con **JWT**, autorización por roles y CRUD de universidades con persistencia en
 
 | Recurso | Enlace |
 |---|---|
-| Backend desplegado | https://universities-management-aspnet.onrender.com |
-| Swagger / OpenAPI | https://universities-management-aspnet.onrender.com/swagger |
-| Especificación OpenAPI (JSON) | https://universities-management-aspnet.onrender.com/swagger/v1/swagger.json |
+| Backend desplegado | https://universities-management-aspnet-hexagonal.onrender.com |
+| Swagger / OpenAPI | https://universities-management-aspnet-hexagonal.onrender.com/swagger |
+| Especificación OpenAPI (JSON) | https://universities-management-aspnet-hexagonal.onrender.com/swagger/v1/swagger.json |
 | Colección Postman | [`postman/universities-management-aspnet.postman_collection.json`](postman/universities-management-aspnet.postman_collection.json) |
 
 > El plan gratuito de Render "duerme" el servicio tras un rato sin uso: la primera petición puede

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\UniversitiesManagement.Infrastructure\UniversitiesManagement.Infrastructure.csproj" />
+    <ProjectReference Include="..\UniversitiesManagement.Application\UniversitiesManagement.Application.csproj" />
+    <ProjectReference Include="..\UniversitiesManagement.Domain\UniversitiesManagement.Domain.csproj" />
+    <ProjectReference Include="..\UniversitiesManagement.Common\UniversitiesManagement.Common.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>
